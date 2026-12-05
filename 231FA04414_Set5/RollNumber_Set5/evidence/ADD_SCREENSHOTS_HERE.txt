@@ -1,0 +1,1 @@
+Save screenshots of notebook outputs, MLflow runs, Prefect flow, Pytest/GitHub Actions, FastAPI /docs and Docker here.
